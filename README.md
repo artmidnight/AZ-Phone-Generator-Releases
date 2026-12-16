@@ -18,8 +18,9 @@ copies offer **Update now / Update later** when a new version is out.
 
 ## Getting started
 1. Run the installer and open **AZ-Phone Generator**. Paste your **licence key** (from Art Midnight).
-2. Pick **United Kingdom** or **United States**, then tick one or more areas (search by town, area code, state
-   or postcode).
+2. Pick **United Kingdom** or **United States**, then tick one or more areas (search by town, area code, state,
+   or type a number). For the UK you can also enter a **postcode** (E, N1, SO14...) to use only the areas that
+   serve it.
 3. Optional: choose the **number type** (Residential, Business / VoIP, Mobile for the US) and a **carrier**.
 4. Enter how many numbers you want (or click **Max**) and click **Generate**. Export the table to CSV, or use
    **Bulk export** for one file per area.
@@ -32,9 +33,11 @@ copies offer **Update now / Update later** when a new version is out.
 - **Skips dead numbers**: import your dialler's carrier log reports or any list, and those numbers are never
   generated again.
 - Ready-to-dial CSV: phone number, address (UK town and postcode district; US city, state and ZIP code), line
-  type, carrier and type. National, E.164, international and digits-only formats.
+  type, carrier and type. National, E.164, international, 44 / 1 + digits and digits-only formats.
+- Generate by postcode in the UK, and every UK postcode district is covered.
 - Millions of numbers in seconds; big runs save straight to a file.
-- **Update number data** gets the latest lists whenever you like. Light and dark themes.
+- Get the regulators' latest number lists whenever you like. Light and dark themes, a collapsible settings panel,
+  and a layout that fits small screens.
 
 Data sources: Ofcom numbering data (contains public sector information licensed under the Open Government
 Licence), NANPA, and GeoNames US postal codes (CC BY 4.0, geonames.org).
