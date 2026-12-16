@@ -1,0 +1,62 @@
+<img src="docs/logo.png" width="80" alt="AZ-Phone Generator">
+
+# AZ-Phone Generator
+
+Make lists of UK and US phone numbers for your dialler, taken only from number ranges that are really in use.
+By **Art Midnight**.
+
+**Download:** the latest `AZPhoneGenerator-Setup-x.y.z.exe` is under [Releases](../../releases/latest). Installed
+copies offer **Update now / Update later** when a new version is out.
+
+![AZ-Phone Generator](docs/main-dark.png)
+
+| United States, light theme | Bulk export |
+|---|---|
+| ![United States](docs/main-light.png) | ![Bulk export](docs/bulk.png) |
+
+*Screenshots show fictional numbers (Ofcom's TV and drama ranges, and 555-01xx).*
+
+## Getting started
+1. Run the installer and open **AZ-Phone Generator**. Paste your **licence key** (from Art Midnight).
+2. Pick **United Kingdom** or **United States**, then tick one or more areas (search by town, area code, state
+   or postcode).
+3. Optional: choose the **number type** (Residential, Business / VoIP, Mobile for the US) and a **carrier**.
+4. Enter how many numbers you want (or click **Max**) and click **Generate**. Export the table to CSV, or use
+   **Bulk export** for one file per area.
+
+## Features
+- Numbers only from ranges the regulators list as in use: every UK area code (Ofcom) and every US area code
+  (NANPA), including Puerto Rico, Guam, the US Virgin Islands and American Samoa. Ranges that don't exist or are
+  not in service are never used.
+- Carrier and Residential / Business-VoIP / Mobile for every number, in both countries.
+- **Skips dead numbers**: import your dialler's carrier log reports or any list, and those numbers are never
+  generated again.
+- Ready-to-dial CSV: phone number, address (UK town and postcode district; US city, state and ZIP code), line
+  type, carrier and type. National, E.164, international and digits-only formats.
+- Millions of numbers in seconds; big runs save straight to a file.
+- **Update number data** gets the latest lists whenever you like. Light and dark themes.
+
+Data sources: Ofcom numbering data (contains public sector information licensed under the Open Government
+Licence), NANPA, and GeoNames US postal codes (CC BY 4.0, geonames.org).
+
+## Support the developer
+If AZ-Phone Generator saves you time, a tip keeps updates coming. Thank you!
+
+☕ **[Buy me a coffee](https://buymeacoffee.com/artmidnight)**
+
+<table>
+  <tr>
+    <td align="center"><a href="https://buymeacoffee.com/artmidnight"><img src="docs/support/buymeacoffee.png" alt="Buy Me a Coffee QR code" width="170" /></a><br /><b>Buy Me a Coffee</b></td>
+    <td align="center"><img src="docs/support/gcash.png" alt="GCash QR code" width="170" /><br /><b>GCash</b></td>
+    <td align="center"><img src="docs/support/gotyme.png" alt="GoTyme Bank QR code" width="170" /><br /><b>GoTyme Bank</b></td>
+    <td align="center"><img src="docs/support/paypal.png" alt="PayPal QR code" width="170" /><br /><b>PayPal</b></td>
+    <td align="center"><img src="docs/support/usdt.png" alt="USDT TRC20 QR code" width="170" /><br /><b>USDT (TRON, TRC20)</b></td>
+  </tr>
+</table>
+
+USDT address (TRON network, TRC20 only): `TLU6HakguhCEtb7dpkzppDinqnMR8NPKFs`
+Send only USDT on the TRON (TRC20) network. Other coins or networks will be lost.
+
+---
+Proprietary - Art Midnight. You need permission from Art Midnight to install and use it.
+Contact: devartmidnight@gmail.com
