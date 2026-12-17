@@ -46,8 +46,9 @@ have never been issued) and made-up names.*
 - **Skips dead numbers**: import your dialler's carrier log reports or any list, and those numbers are never
   generated again.
 - Ready-to-dial CSV: phone number, optional random names (title, first, middle initial, last), address (UK town
-  and postcode district; US city, state and ZIP code; Australian suburb, state and postcode; New Zealand suburb, region and postcode; Irish town, county and Eircode
-  routing key; Canadian city, province, postal code and exchange area), line type, carrier
+  and postcode district; US city, state, ZIP code and rate centre; Australian suburb, state, postcode and numbering
+  area; New Zealand suburb, region, postcode and local calling area; Irish town, county, Eircode routing key and
+  numbering area; Canadian city, province, postal code and exchange area), line type, carrier
   and type. National, E.164, international, country code + digits and digits-only formats.
 - Generate by postcode in the UK, Canada, Australia, New Zealand and Ireland; every UK postcode district, Canadian
   postal code area, Australian postcode, New Zealand street / rural delivery postcode and Irish Eircode routing key
