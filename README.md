@@ -2,7 +2,8 @@
 
 # AZ-Phone Generator
 
-Make lists of UK and US phone numbers for your dialler, taken only from number ranges that are really in use.
+Make lists of UK, US and Australian phone numbers for your dialler, taken only from number ranges that are
+really in use.
 By **Art Midnight**.
 
 **Download:** the latest `AZPhoneGenerator-Setup-x.y.z.exe` is under [Releases](../../releases/latest). Installed
@@ -10,30 +11,33 @@ copies offer **Update now / Update later** when a new version is out.
 
 ![AZ-Phone Generator](docs/main-dark.png)
 
-| United States, light theme | Bulk export |
+| United States, light theme | Australia |
 |---|---|
-| ![United States](docs/main-light.png) | ![Bulk export](docs/bulk.png) |
+| ![United States](docs/main-light.png) | ![Australia](docs/main-au.png) |
 
-*Screenshots show fictional numbers (Ofcom's TV and drama ranges, and 555-01xx).*
+*Screenshots show fictional numbers (the regulators' TV and drama ranges, and 555-01xx) and made-up names.*
 
 ## Getting started
 1. Run the installer and open **AZ-Phone Generator**. Paste your **licence key** (from Art Midnight).
-2. Pick **United Kingdom** or **United States**, then tick one or more areas (search by town, area code, state,
-   or type a number). For the UK you can also enter a **postcode** (E, N1, SO14...) to use only the areas that
-   serve it.
+2. Pick **United Kingdom**, **United States** or **Australia**, then tick one or more areas (search by town,
+   suburb, area code, state, or type a number). For the UK and Australia you can also enter a **postcode**
+   (E, N1, SO14... / 2150, 3000...) to use only the areas that serve it.
 3. Optional: choose the **number type** (Residential, Business / VoIP, Mobile for the US) and a **carrier**.
 4. Enter how many numbers you want (or click **Max**) and click **Generate**. Export the table to CSV, or use
    **Bulk export** for one file per area.
 
 ## Features
-- Numbers only from ranges the regulators list as in use: every UK area code (Ofcom) and every US area code
+- Numbers only from ranges the regulators list as in use (Ofcom, NANPA and ACMA): every UK area code (Ofcom) and every US area code
   (NANPA), including Puerto Rico, Guam, the US Virgin Islands and American Samoa. Ranges that don't exist or are
   not in service are never used.
-- Carrier and Residential / Business-VoIP / Mobile for every number, in both countries.
+- Every UK area code and UK mobile, every US area code, and all of Australia's 2,100 numbering areas and
+  mobiles.
+- Carrier and Residential / Business-VoIP / Mobile for every number, in every country.
 - **Skips dead numbers**: import your dialler's carrier log reports or any list, and those numbers are never
   generated again.
-- Ready-to-dial CSV: phone number, address (UK town and postcode district; US city, state and ZIP code), line
-  type, carrier and type. National, E.164, international, 44 / 1 + digits and digits-only formats.
+- Ready-to-dial CSV: phone number, optional random names (title, first, middle initial, last), address (UK town
+  and postcode district; US city, state and ZIP code; Australian suburb, state and postcode), line type, carrier
+  and type. National, E.164, international, 44 / 1 + digits and digits-only formats.
 - Generate by postcode in the UK, and every UK postcode district is covered.
 - Millions of numbers in seconds; big runs save straight to a file.
 - Get the regulators' latest number lists whenever you like. Light and dark themes, a collapsible settings panel,
