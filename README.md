@@ -2,7 +2,7 @@
 
 # AZ-Phone Generator
 
-Make lists of UK, US, Australian and New Zealand phone numbers for your dialler, taken only from number ranges that are
+Make lists of UK, US, Australian, New Zealand and Irish phone numbers for your dialler, taken only from number ranges that are
 really in use.
 By **Art Midnight**.
 
@@ -15,42 +15,45 @@ copies offer **Update now / Update later** when a new version is out.
 |---|---|
 | ![United States](docs/main-light.png) | ![Australia](docs/main-au.png) |
 
-| New Zealand |
-|---|
-| ![New Zealand](docs/main-nz.png) |
+| New Zealand | Ireland |
+|---|---|
+| ![New Zealand](docs/main-nz.png) | ![Ireland](docs/main-ie.png) |
 
-*Screenshots show fictional numbers (the regulators' TV and drama ranges, 555-01xx, and New Zealand ranges that
+*Screenshots show fictional numbers (the regulators' TV and drama ranges, 555-01xx, and New Zealand and Irish ranges that
 have never been issued) and made-up names.*
 
 ## Getting started
 1. Run the installer and open **AZ-Phone Generator**. Paste your **licence key** (from Art Midnight).
-2. Pick **UK**, **USA**, **Australia** or **New Zealand**, then tick one or more areas (search by town,
-   suburb, area code, state, or type a number). For the UK, Australia and New Zealand you can also enter a
-   **postcode** (E, N1, SO14... / 2150, 3000... / 6011, 8041...) to use only the areas that serve it.
+2. Pick **UK**, **USA**, **Australia**, **New Zealand** or **Ireland**, then tick one or more areas (search by town,
+   suburb, area code, state, county, or type a number). For the UK, Australia, New Zealand and Ireland you can also
+   enter a **postcode** (E, N1, SO14... / 2150, 3000... / 6011, 8041... / Eircode area H91, D04...) to use only the
+   areas that serve it.
 3. Optional: choose the **number type** (Residential, Business / VoIP, Mobile for the US) and a **carrier**.
 4. Enter how many numbers you want (or click **Max**) and click **Generate**. Export the table to CSV, or use
    **Bulk export** for one file per area.
 
 ## Features
-- Numbers only from ranges the regulators list as in use (Ofcom, NANPA, ACMA and New Zealand's NAD). Ranges that
+- Numbers only from ranges the regulators list as in use (Ofcom, NANPA, ACMA, New Zealand's NAD and Ireland's ComReg). Ranges that
   don't exist or are not in service are never used.
 - Every UK area code and UK mobile; every US area code, including Puerto Rico, Guam, the US Virgin Islands and
   American Samoa; all of Australia's 2,100 numbering areas and Australian mobiles; all of New Zealand's 102 local calling areas
-  and New Zealand mobiles.
+  and New Zealand mobiles; all of Ireland's 106 numbering areas (every area code, all 26 counties) and Irish mobiles.
 - Carrier and Residential / Business-VoIP / Mobile for every number, in every country.
 - **Skips dead numbers**: import your dialler's carrier log reports or any list, and those numbers are never
   generated again.
 - Ready-to-dial CSV: phone number, optional random names (title, first, middle initial, last), address (UK town
-  and postcode district; US city, state and ZIP code; Australian suburb, state and postcode; New Zealand suburb, region and postcode), line type, carrier
+  and postcode district; US city, state and ZIP code; Australian suburb, state and postcode; New Zealand suburb, region and postcode; Irish town, county and Eircode
+  routing key), line type, carrier
   and type. National, E.164, international, country code + digits and digits-only formats.
-- Generate by postcode in the UK, Australia and New Zealand; every UK postcode district, Australian postcode and
-  New Zealand street / rural delivery postcode is covered.
+- Generate by postcode in the UK, Australia, New Zealand and Ireland; every UK postcode district, Australian postcode,
+  New Zealand street / rural delivery postcode and Irish Eircode routing key is covered.
 - Millions of numbers in seconds; big runs save straight to a file.
 - Get the regulators' latest number lists whenever you like. Light and dark themes, a collapsible settings panel,
   and a layout that fits small screens.
 
 Data sources: Ofcom numbering data (contains public sector information licensed under the Open Government
-Licence), NANPA, the ACMA Register of Numbers, the NAD Number Register (New Zealand), and GeoNames postcodes (CC BY 4.0, geonames.org).
+Licence), NANPA, the ACMA Register of Numbers, the NAD Number Register (New Zealand), ComReg (Ireland), Autoaddress Eircode routing key areas (open data), and
+GeoNames postcodes and places (CC BY 4.0, geonames.org).
 
 ## Support the developer
 If AZ-Phone Generator saves you time, a tip keeps updates coming. Thank you!
