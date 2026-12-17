@@ -27,24 +27,23 @@ copies offer **Update now / Update later** when a new version is out.
    **Bulk export** for one file per area.
 
 ## Features
-- Numbers only from ranges the regulators list as in use (Ofcom, NANPA and ACMA): every UK area code (Ofcom) and every US area code
-  (NANPA), including Puerto Rico, Guam, the US Virgin Islands and American Samoa. Ranges that don't exist or are
+- Numbers only from ranges the regulators list as in use (Ofcom, NANPA and ACMA). Ranges that don't exist or are
   not in service are never used.
-- Every UK area code and UK mobile, every US area code, and all of Australia's 2,100 numbering areas and
-  mobiles.
+- Every UK area code and UK mobile; every US area code, including Puerto Rico, Guam, the US Virgin Islands and
+  American Samoa; all of Australia's 2,100 numbering areas and Australian mobiles.
 - Carrier and Residential / Business-VoIP / Mobile for every number, in every country.
 - **Skips dead numbers**: import your dialler's carrier log reports or any list, and those numbers are never
   generated again.
 - Ready-to-dial CSV: phone number, optional random names (title, first, middle initial, last), address (UK town
   and postcode district; US city, state and ZIP code; Australian suburb, state and postcode), line type, carrier
-  and type. National, E.164, international, 44 / 1 + digits and digits-only formats.
-- Generate by postcode in the UK, and every UK postcode district is covered.
+  and type. National, E.164, international, country code + digits and digits-only formats.
+- Generate by postcode in the UK and Australia; every UK postcode district and Australian postcode is covered.
 - Millions of numbers in seconds; big runs save straight to a file.
 - Get the regulators' latest number lists whenever you like. Light and dark themes, a collapsible settings panel,
   and a layout that fits small screens.
 
 Data sources: Ofcom numbering data (contains public sector information licensed under the Open Government
-Licence), NANPA, and GeoNames US postal codes (CC BY 4.0, geonames.org).
+Licence), NANPA, the ACMA Register of Numbers, and GeoNames postcodes (CC BY 4.0, geonames.org).
 
 ## Support the developer
 If AZ-Phone Generator saves you time, a tip keeps updates coming. Thank you!
