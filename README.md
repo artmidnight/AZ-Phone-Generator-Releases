@@ -2,7 +2,7 @@
 
 # AZ-Phone Generator
 
-Make lists of UK, US, Canadian, Australian, New Zealand and Irish phone numbers for your dialler, taken only from number ranges that are
+Make lists of UK, US, Canadian, Irish, Australian, New Zealand and Belgian phone numbers for your dialler, taken only from number ranges that are
 really in use.
 By **Art Midnight**.
 
@@ -19,46 +19,47 @@ copies offer **Update now / Update later** when a new version is out.
 |---|---|
 | ![New Zealand](docs/main-nz.png) | ![Ireland](docs/main-ie.png) |
 
-| Canada |
-|---|
-| ![Canada](docs/main-ca.png) |
+| Canada | Belgium |
+|---|---|
+| ![Canada](docs/main-ca.png) | ![Belgium](docs/main-be.png) |
 
-*Screenshots show fictional numbers (the regulators' TV and drama ranges, 555-01xx, and New Zealand and Irish ranges that
-have never been issued) and made-up names.*
+*Screenshots show fictional numbers (the regulators' TV and drama ranges, 555-01xx, and New Zealand, Irish and Belgian ranges
+that have never been issued) and made-up names.*
 
 ## Getting started
 1. Run the installer and open **AZ-Phone Generator**. Paste your **licence key** (from Art Midnight).
-2. Pick **UK**, **USA**, **Canada**, **Australia**, **New Zealand** or **Ireland**, then tick one or more areas (search by town,
-   suburb, area code, state, province, county, or type a number). For the UK, Canada, Australia, New Zealand and
-   Ireland you can also enter a **postcode** (E, N1, SO14... / M5V, M5V 3L9... / 2150, 3000... / 6011, 8041... /
-   Eircode area H91, D04...) to use only the areas that serve it.
+2. Pick **UK**, **USA**, **Canada**, **Ireland**, **Australia**, **New Zealand** or **Belgium**, then tick one or more areas (search by town,
+   suburb, area code, state, province, county, or type a number). For the UK, Canada, Australia, New Zealand,
+   Ireland and Belgium you can also enter a **postcode** (E, N1, SO14... / M5V, M5V 3L9... / 2150, 3000... /
+   6011, 8041... / Eircode area H91, D04... / 1000, 9000...) to use only the areas that serve it.
 3. Optional: choose the **number type** (Residential, Business / VoIP, Mobile for the US) and a **carrier**.
 4. Enter how many numbers you want (or click **Max**) and click **Generate**. Export the table to CSV, or use
    **Bulk export** for one file per area.
 
 ## Features
-- Numbers only from ranges the regulators list as in use (Ofcom, NANPA, Canada's CNA, ACMA, New Zealand's NAD and Ireland's ComReg). Ranges that
+- Numbers only from ranges the regulators list as in use (Ofcom, NANPA, Canada's CNA, ACMA, New Zealand's NAD, Ireland's ComReg and Belgium's BIPT). Ranges that
   don't exist or are not in service are never used.
 - Every UK area code and UK mobile; every US area code, including Puerto Rico, Guam, the US Virgin Islands and
   American Samoa; all of Canada's 2,997 exchange areas in every province and territory; all of Australia's 2,100 numbering areas and Australian mobiles; all of New Zealand's 102 local calling areas
-  and New Zealand mobiles; all of Ireland's 106 numbering areas (every area code, all 26 counties) and Irish mobiles.
+  and New Zealand mobiles; all of Ireland's 106 numbering areas (every area code, all 26 counties) and Irish mobiles; all of Belgium's 40 zones and Belgian mobiles.
 - Carrier and Residential / Business-VoIP / Mobile for every number, in every country.
 - **Skips dead numbers**: import your dialler's carrier log reports or any list, and those numbers are never
   generated again.
 - Ready-to-dial CSV: phone number, optional random names (title, first, middle initial, last), address (UK town
   and postcode district; US city, state, ZIP code and rate centre; Australian suburb, state, postcode and numbering
   area; New Zealand suburb, region, postcode and local calling area; Irish town, county, Eircode routing key and
-  numbering area; Canadian city, province, postal code and exchange area), line type, carrier
+  numbering area; Canadian city, province, postal code and exchange area; Belgian town, province, postcode,
+  region, language and zone), line type, carrier
   and type. National, E.164, international, country code + digits and digits-only formats.
-- Generate by postcode in the UK, Canada, Australia, New Zealand and Ireland; every UK postcode district, Canadian
-  postal code area, Australian postcode, New Zealand street / rural delivery postcode and Irish Eircode routing key
-  is covered.
+- Generate by postcode in the UK, Canada, Australia, New Zealand, Ireland and Belgium; every UK postcode district, Canadian
+  postal code area, Australian postcode, New Zealand street / rural delivery postcode, Irish Eircode routing key
+  and Belgian postcode is covered.
 - Millions of numbers in seconds; big runs save straight to a file.
 - Get the regulators' latest number lists whenever you like. Light and dark themes, a collapsible settings panel,
   and a layout that fits small screens.
 
 Data sources: Ofcom numbering data (contains public sector information licensed under the Open Government
-Licence), NANPA, the ACMA Register of Numbers, the NAD Number Register (New Zealand), ComReg (Ireland), the Canadian Numbering Administrator, Autoaddress Eircode routing key areas (open data), and
+Licence), NANPA, the ACMA Register of Numbers, the NAD Number Register (New Zealand), ComReg (Ireland), the Canadian Numbering Administrator, BIPT (Belgium), Wikidata (CC0), Autoaddress Eircode routing key areas (open data), and
 GeoNames postcodes and places (CC BY 4.0, geonames.org).
 
 ## Support the developer
